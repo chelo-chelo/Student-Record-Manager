@@ -8,6 +8,7 @@ public class Main {
         viewStudents();
         deleteStudent("Alice");
         countStudents();
+        searchStudent();
     } 
 
     static void addStudent(String name) { 
@@ -26,5 +27,12 @@ public class Main {
     }
     static void countStudents() { 
         System.out.println("Total students: " + students.size()); 
+    }
+    static void searchStudent(){
+        if (students.contains(name)) {
+            System.out.println(name + " found.");
+        } else {
+            System.out.println(name + " not found.");
+        }
     }
 }
