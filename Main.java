@@ -9,6 +9,7 @@ public class Main {
         deleteStudent("Alice");
         countStudents();
         searchStudent();
+        updateStudent();
     } 
 
     static void addStudent(String name) { 
@@ -33,6 +34,15 @@ public class Main {
             System.out.println(name + " found.");
         } else {
             System.out.println(name + " not found.");
+        }
+    }
+    static void updateStudent(String oldName, String newName) {
+        int index = students.indexOf(oldName);
+        if (index != -1) {
+            students.set(index, newName);
+            System.out.println(oldName + " updated to " + newName + ".");
+        } else {
+            System.out.println(oldName + " not found.");
         }
     }
 }
